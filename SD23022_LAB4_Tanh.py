@@ -1,0 +1,15 @@
+import streamlit as st
+import numpy as np
+import matplotlib.pyplot as plt
+
+st.title("Tanh Activation Function")
+
+x = np.linspace(-10, 10, 100)
+tanh = np.tanh(x)
+
+plt.figure()
+plt.plot(x, tanh)
+plt.xlabel("Input")
+plt.ylabel("Output")
+plt.title("Tanh Function")
+st.pyplot(plt)
